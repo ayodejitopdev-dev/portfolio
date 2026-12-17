@@ -4,7 +4,7 @@ export const person = {
   name: "Ayodeji Ayilola",
   title: "Senior Software Engineer",
   location: "Dallas, Texas",
-  email: "ayodeji.toptal@gmail.com",
+  email: "ayodeji.topdev@gmail.com",
   description:
     "Senior software engineer in Dallas, Texas. Full-stack development with Python, Django, FastAPI, React and Next.js, plus evaluation of AI-generated code.",
 };
